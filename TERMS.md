@@ -1,6 +1,8 @@
-# Terms of Service — Creator Publisher
+# Terms of Service
 _Last updated: 28 November 2026_
 
-Creator Publisher is a private tool, not a public service. Only its owner uses it, to publish the owner's own content to their own Facebook Pages and Instagram accounts, following Meta's Platform Terms and Community Standards. The app is provided as is, with no warranty. The owner is responsible for all content published with it.
+The publishing tools described on this website are private tools, not public services. Only their owner uses them, to publish the owner's own content to accounts they own or manage, following each platform's terms, including the [Meta Platform Terms](https://developers.facebook.com/terms/) and the [YouTube Terms of Service](https://www.youtube.com/t/terms).
 
-Questions: [open an issue on this repository](https://github.com/sreeparna-m/creator-legal/issues).
+The tools are provided as is, with no warranty. The owner is responsible for all content published with them.
+
+Questions: [open an issue on this website's GitHub repository](https://github.com/sreeparna-m/creator-legal/issues).

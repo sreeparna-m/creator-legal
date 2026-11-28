@@ -1,22 +1,25 @@
-# Privacy Policy — Creator Publisher
+# Privacy Policy
 _Last updated: 28 November 2026_
 
-Creator Publisher ("the app") is a personal publishing tool. It is used only by its owner to upload their own content to Facebook Pages and Instagram professional accounts that they own or manage.
+This privacy policy covers the personal publishing tools ("the apps") that the owner of this website uses to publish their own videos, Reels and posts to social media accounts they own or manage, including Facebook Pages, Instagram professional accounts and YouTube channels.
 
-## What data the app uses
-- Access tokens issued by Meta, used only to publish and manage the owner's own Pages and Instagram accounts.
-- Basic Page and Instagram account details (ID, name) and the media, captions and insights for the owner's own posts.
+## Who uses the apps
+The apps are private. They are used only by their owner, for the owner's own accounts. They are not offered to the public.
 
-## What the app does not do
-- It does not collect data from other Facebook or Instagram users.
-- It does not sell, rent or share any data with third parties.
-- It does not use data for advertising or profiling.
+## What data the apps use
+- Access tokens issued by the platform (Meta or Google), used only to publish and manage the owner's own accounts.
+- Basic account details (account ID and name) and the media, titles, captions and statistics of the owner's own posts and videos.
+
+## What the apps do not do
+- They do not collect data about other users, viewers or followers.
+- They do not sell, rent or share data with third parties.
+- They do not use data for advertising or profiling.
 
 ## Storage and security
-Tokens and media are stored only on the owner's private computers and are never published. Tokens can be revoked at any time from Facebook Settings → Business Integrations.
+Tokens and media are stored only on the owner's private computers and are never published. Access can be revoked at any time from the platform's settings (see [Data Deletion](DATA-DELETION.md)).
 
-## Data deletion
-See [DATA-DELETION.md](DATA-DELETION.md).
+## Platform policies
+Use of Meta products follows the [Meta Privacy Policy](https://www.facebook.com/privacy/policy/). For YouTube, see the [YouTube app page](YOUTUBE.md), the [YouTube Terms of Service](https://www.youtube.com/t/terms) and the [Google Privacy Policy](https://policies.google.com/privacy).
 
 ## Contact
-For questions about this policy, [open an issue on this repository](https://github.com/sreeparna-m/creator-legal/issues).
+For questions, [open an issue on this website's GitHub repository](https://github.com/sreeparna-m/creator-legal/issues).
